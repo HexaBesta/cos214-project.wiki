@@ -19,6 +19,16 @@
 
 - Territory:
   - Terrain
-  - country
+  - Country
 
+- Vehicles
+  - Tanks
+  - Cars
+  - Submarines
+  - Battleships
+  - Airplanes
+  - Helicopters
+
+- Enemies
+  - Emus
 
