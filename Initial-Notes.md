@@ -10,11 +10,11 @@
   - Roles - eg spies, first line of defense, 
 
 - Transport:
- - Troops
- - Food
- - Weapons
- - Prisoners 
+  - Troops
+  - Food
+  - Weapons
+  - Prisoners 
 
 - Territory:
- - Terrain
+  - Terrain
 
