@@ -14,8 +14,11 @@
   - Troops
   - Food
   - Weapons
-  - Prisoners 
+  - Prisoners
+
 
 - Territory:
   - Terrain
+  - country
+
 
