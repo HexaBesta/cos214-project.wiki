@@ -3,11 +3,11 @@
 - Alliances 
 
 - Troops:
- - Health
- - Weapons
- - Armour
- - Hierarchy (Private, Colonel, Sergeant, General)
- - Roles - eg spies, first line of defense, 
+  - Health
+  - Weapons
+  - Armour
+  - Hierarchy (Private, Colonel, Sergeant, General)
+  - Roles - eg spies, first line of defense, 
 
 - Transport:
  - Troops
