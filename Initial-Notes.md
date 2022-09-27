@@ -5,6 +5,7 @@
 - Troops:
   - Health
   - Weapons
+    - Nuclear Ghandi
   - Armour
   - Command Hierarchy (Private, Colonel, Sergeant, General)
   - Composition hierarchy (Soldiers->Team->Platoon->Company->Battalion->Brigade->Division->Corps->Army)  (don't need them all just as an indication)
@@ -15,19 +16,20 @@
   - Food
   - Weapons
   - Prisoners
+    - Vehicles
+      - Tanks
+      - Cars
+      - Submarines
+      - Battleships
+      - Airplanes
+      - Helicopters
 
 
 - Territory:
   - Terrain
   - Country
 
-- Vehicles
-  - Tanks
-  - Cars
-  - Submarines
-  - Battleships
-  - Airplanes
-  - Helicopters
+
 
 - Enemies
   - Emus
