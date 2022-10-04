@@ -36,6 +36,7 @@
 
 ### Questions
 * What does `void updatePlatoons(int type, string platoonName);` do? Also, what does the `int type` represent?
+* Why would we want to iterate through an area with an Iterator? It has two platoons, maybe we can iterate through those?
 
 ***
 
