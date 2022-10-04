@@ -15,7 +15,7 @@
 ***
 
 
-## Area - questions and issues
+## MapComponent- questions and issues
 
 ***
 
