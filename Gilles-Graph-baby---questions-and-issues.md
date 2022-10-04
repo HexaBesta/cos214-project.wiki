@@ -1,5 +1,6 @@
-## Map, questions and issues
+## Map - questions and issues
 
+***
 ***
 
 ### Questions
@@ -11,3 +12,20 @@
 
 ### Issues
 * none yet
+
+***
+***
+
+
+## Area - questions and issues
+
+***
+
+### Questions
+* Why are there two `attach()` and `detach()` functions. I'm guessing this is a mistake, just making sure it is before I get rid of the duplicates
+
+***
+
+### Issues
+* none yet
+***
