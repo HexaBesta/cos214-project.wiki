@@ -29,3 +29,16 @@
 ### Issues
 * none yet
 ***
+
+## Area- questions and issues
+
+***
+
+### Questions
+* What does `void updatePlatoons(int type, string platoonName);` do? Also, what does the `int type` represent?
+
+***
+
+### Issues
+* none yet
+***
