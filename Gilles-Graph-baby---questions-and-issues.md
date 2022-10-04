@@ -21,6 +21,7 @@
 
 ### Questions
 * Why are there two `attach()` and `detach()` functions. I'm guessing this is a mistake, just making sure it is before I get rid of the duplicates
+* If only one Map object can observe a MapComponent, do we need to take a parameter in the `detach(Map* map)` function?
 
 ***
 
