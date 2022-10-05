@@ -5,9 +5,9 @@
 ### Questions
 * It look like `string createTransportRoutes(Area *area1, Area *area2);` and `string destroyTransportRoute(Area *area1);` both return strings. What would those strings contain if they are meant to be there?
 * How do we know which area is chosen in the `Area *chooseArea();` function? Should we take in an identifying parameter or am I missing something?
-  - _We can print in the chooseArea function so that the user can select in interactive mode. Maybe pass in a boolean to determine which mode we're in and then in simulation mode we just select a random area based on some criteria. _
+  - _We can print in the chooseArea function so that the user can select in interactive mode. Maybe pass in a boolean to determine which mode we're in and then in simulation mode we just select a random area based on some criteria._
 * What exactly will `void update();` do when called by `notify()`?
-  - _It will attempt (based on whether there are transportRoutes etc) to send reinforcements to the Area/troop which called requestReinforcements triggering the notify. Could return a boolean if needs be to show success. 
+  - _It will attempt (based on whether there are transportRoutes etc) to send reinforcements to the Area/troop which called requestReinforcements triggering the notify. Could return a boolean if needs be to show success._
 
 ***
 
