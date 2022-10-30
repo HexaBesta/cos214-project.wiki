@@ -6,7 +6,7 @@
   *  Through which users can view the map
 * ## Provide a Player:
   *  That can be either a CPU or a User:
-  *  ###The CPU will:
+  *  ### The CPU will:
     * Make automated decisions on the initialisation of the game
     * Make automated decisions on the actions to take with each round
     * Make automated decisions about where to move platoons, which factories to request and when to attack transport routes
