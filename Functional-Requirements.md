@@ -11,10 +11,20 @@
     * Make automated decisions on the actions to take with each round
     * Make automated decisions about where to move platoons, which factories to request and when to attack transport routes
     * Make automated decisions about platoon strategy during battle, including when to change strategy, when to retreat and when to request reinforcements.
+* ## Provide a Map
+  * That contains and manages areas and transport routes
+  * That contains a vector of all countries (active and inactive)
+  * That manages the creation of transport routes between areas. 
+  * That manages the requests for additional factories to specified areas.
+  * That manages the requests for reinforcements by platoons
 * ## Provide a means to interact with the Map (War Theatre)
-  * By allowing users to view the map
+  * By allowing players to view the map
+  * By allowing players to get detailed information about specific areas on the map
+  * By allowing players to march platoons in and out of areas
   * By colouring the map to show the progress of the war
+  * By managing the creation of trans
   * By allowing users to destroy selected transport routes
+  
 * ## Provide a internal Battle Engine:
   * Which controls the flow of battles between alliances in an area
   * Which works on a turn-based approach
