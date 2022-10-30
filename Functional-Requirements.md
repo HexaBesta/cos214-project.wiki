@@ -11,6 +11,11 @@
     *  Make automated decisions on the actions to take with each round
     *  Make automated decisions about where to move platoons, which factories to request and when to attack transport routes
     *  Make automated decisions about platoon strategy during battle, including when to change strategy, when to retreat and when to request reinforcements.
+* ### The User will:
+  * Make decisions on the initialization of the game through GUI/Terminal
+  * Make decisions on the actions to be performed each round
+  * Make decisions about where to move platoons, add factories to areas/request from factories and when to attack transport routes
+  * Make decisions about the platoons strategy mid battle, this includes when to change strategy, when to request reinforcements and when to retreat.
 * ## Provide a Map
   * That contains and manages areas and transport routes
   * That contains a reference to all countries (active and inactive)
@@ -26,6 +31,21 @@
   * By colouring the map to show the progress of the war
   * By managing the creation of trans
   * By allowing users to destroy selected transport routes
+* ## Provide Areas that:
+  * Consists of both Air and Land Theatres of War
+  * Can be occupied by an alliance/country by marching in
+  * Can have factories
+  * ### Factories consist of:
+    * Goods which increase the moral of the platoon
+    * Medics which increase the health of the platoon
+    * Ammo which replenishes the ammo of the platoon
+  * Initiate battles between defenders and attackers:
+* ## Provide platoons that:
+  * attack other platoons
+  * take damage from other platoons
+  * keeps track of the units morale, health and damage
+  * consists of soldiers, vehicles
+  * that has an active weapon strategy (precision/explosive) 
 * ## Provide a internal Battle Engine:
   * Which controls the flow of battles between alliances in an area
   * Which works on a turn-based approach
