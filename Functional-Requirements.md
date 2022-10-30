@@ -7,10 +7,10 @@
 * ## Provide a Player:
   *  That can be either a CPU or a User:
   *  ### The CPU will:
-    * Make automated decisions on the initialisation of the game
-    * Make automated decisions on the actions to take with each round
-    * Make automated decisions about where to move platoons, which factories to request and when to attack transport routes
-    * Make automated decisions about platoon strategy during battle, including when to change strategy, when to retreat and when to request reinforcements.
+    *  Make automated decisions on the initialisation of the game
+    *  Make automated decisions on the actions to take with each round
+    *  Make automated decisions about where to move platoons, which factories to request and when to attack transport routes
+    *  Make automated decisions about platoon strategy during battle, including when to change strategy, when to retreat and when to request reinforcements.
 * ## Provide a Map
   * That contains and manages areas and transport routes
   * That contains a vector of all countries (active and inactive)
