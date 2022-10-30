@@ -11,8 +11,8 @@
     *  Make automated decisions on the actions to take with each round
     *  Make automated decisions about where to move platoons, which factories to request and when to attack transport routes
     *  Make automated decisions about platoon strategy during battle, including when to change strategy, when to retreat and when to request reinforcements.
-* ### The User will:
-  * Make decisions on the initialization of the game through GUI/Terminal
+  * ### The User will:
+    * Make decisions on the initialization of the game through GUI/Terminal
   * Make decisions on the actions to be performed each round
   * Make decisions about where to move platoons, add factories to areas/request from factories and when to attack transport routes
   * Make decisions about the platoons strategy mid battle, this includes when to change strategy, when to request reinforcements and when to retreat.
