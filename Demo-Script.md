@@ -19,7 +19,7 @@
 * Countries occupy areas by marching units into them.
   * Marching units from an area into an enemy occupied area results in a battle.
     * Battles involve units taking turns to attack each other with the attacker going first .
-    * Battles are resolved at the end of the alliance's turn .
+    * Battles are resolved at the end of the alliances turn .
     * Battle can be resolved by:
       * The attacker being killed.
       * The defender being killed. 
