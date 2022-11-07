@@ -74,3 +74,6 @@
 ### End turn
 * At any point an alliance can choose to end its turn early.
 * This passes the turn to the other alliance.
+
+##Real Mode
+Real mode uses a CPU class to make all the above decisions for alliances and thus can simulate a war with no user input.
