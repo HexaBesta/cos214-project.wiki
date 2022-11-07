@@ -6,7 +6,7 @@
   * Their aim is to occupy all opposing areas, marching through neutral areas if necessary. 
 
 * Go over assumptions (quickly - as a scenario  - Voice)
-  * The simulator can run in a Graphical User Interface or the terminal, with User and CPU modes in both.
+  * The simulator can run in a Graphical User Interface or in the terminal, with User and CPU modes in both.
   * Countries can control, create and join together platoons - both air and land
   * Countries can give individual platoons different strategies during Battle and control their behaviour
   * (The two main strategies being precision weapons versus explosives)
